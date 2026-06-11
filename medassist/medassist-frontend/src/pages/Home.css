@@ -1,0 +1,123 @@
+.chatbot-section {
+  padding: 60px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  margin: 40px 0;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.chatbot-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.chatbot-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.chatbot-header p {
+  font-size: 16px;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.chatbot-container {
+  height: 500px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+/* Chatbot specific styles for home page */
+.chatbot-section .chatbot-container {
+  height: 400px;
+  margin: 0 auto;
+}
+
+.chatbot-section .chatbot-header {
+  margin-bottom: 20px;
+}
+
+.chatbot-section .chatbot-header h2 {
+  font-size: 24px;
+}
+
+.chatbot-section .chatbot-header p {
+  font-size: 14px;
+  max-width: 500px;
+}
+
+.chatbot-section .chatbot-actions {
+  padding: 15px;
+  justify-content: center;
+  gap: 15px;
+}
+
+.chatbot-section .action-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+.chatbot-section .action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .chatbot-section {
+    padding: 40px 15px;
+    margin: 20px 0;
+  }
+  
+  .chatbot-section .chatbot-container {
+    height: 350px;
+  }
+  
+  .chatbot-section .chatbot-header h2 {
+    font-size: 22px;
+  }
+  
+  .chatbot-section .chatbot-header p {
+    font-size: 13px;
+    max-width: 400px;
+  }
+  
+  .chatbot-section .action-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .chatbot-section {
+    padding: 30px 10px;
+    margin: 10px 0;
+  }
+  
+  .chatbot-section .chatbot-container {
+    height: 300px;
+  }
+  
+  .chatbot-section .chatbot-header h2 {
+    font-size: 20px;
+  }
+  
+  .chatbot-section .chatbot-header p {
+    font-size: 12px;
+    max-width: 350px;
+  }
+  
+  .chatbot-section .action-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Successful - MedAssist</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+    .container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo {
+      color: #007bff;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .success {
+      color: #28a745;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .role-badge {
+      display: inline-block;
+      padding: 6px 12px;
+      background-color: #e9ecef;
+      border-radius: 999px;
+      font-size: 12px;
+      color: #495057;
+      margin: 8px 0 18px;
+    }
+    .footer {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid #eee;
+      font-size: 14px;
+      color: #666;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">MedAssist</div>
+      <div class="success">Registration Successful</div>
+      <div class="role-badge">Role: {{role}}</div>
+    </div>
+
+    <p>Hello {{name}},</p>
+
+    <p>Your account has been created successfully. You can now log in to MedAssist using the email address you registered with.</p>
+
+    <p>If you did not create this account, please contact support immediately at <strong>{{supportEmail}}</strong>.</p>
+
+    <div class="footer">
+      <p>Thank you for choosing MedAssist</p>
+      <p>This is an automated message. Please do not reply.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Appointment Reminder</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background-color: #FF9800; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background-color: #f9f9f9; }
+        .appointment-details { background-color: white; padding: 15px; border-radius: 5px; margin: 20px 0; border: 2px solid #FF9800; }
+        .meeting-link { background-color: #fff3e0; padding: 15px; border-radius: 5px; margin: 20px 0; border-left: 4px solid #FF9800; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+        .button { display: inline-block; padding: 12px 24px; background-color: #FF9800; color: white; text-decoration: none; border-radius: 5px; margin: 10px 0; }
+        .urgent { color: #f44336; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔔 Appointment Reminder</h1>
+        </div>
+
+        <div class="content">
+            <p>Dear {{patientName}},</p>
+
+            <p>This is a friendly reminder about your upcoming appointment with MedAssist.</p>
+
+            <div class="appointment-details">
+                <h3>Appointment Details:</h3>
+                <p><strong>Doctor:</strong> {{doctorName}}</p>
+                <p><strong>Date:</strong> {{appointmentDate}}</p>
+                <p><strong>Time:</strong> {{timeSlot}}</p>
+                <p><strong>Status:</strong> Confirmed</p>
+            </div>
+
+            {{#if meetingLink}}
+            <div class="meeting-link">
+                <h3>📹 Virtual Consultation Link</h3>
+                <p>Click the button below to join your virtual consultation:</p>
+                <a href="{{meetingLink}}" class="button">Join Meeting Now</a>
+                <p><strong>Meeting Link:</strong> {{meetingLink}}</p>
+            </div>
+            {{/if}}
+
+            <p class="urgent">⚠️ Your appointment is scheduled for tomorrow. Please ensure you're prepared!</p>
+
+            <p><strong>Preparation Checklist:</strong></p>
+            <ul>
+                <li>Test your internet connection and device (if virtual consultation)</li>
+                <li>Have your medical history or previous records ready</li>
+                <li>Prepare questions you want to ask your doctor</li>
+                <li>Arrive 5-10 minutes early</li>
+            </ul>
+
+            <p>If you need to reschedule or have any questions, please contact us immediately at {{supportEmail}}.</p>
+
+            <p>We look forward to your appointment!</p>
+
+            <p>Best regards,<br>MedAssist Team</p>
+        </div>
+
+        <div class="footer">
+            <p>This is an automated reminder. Please do not reply to this email.</p>
+            <p>&copy; 2024 MedAssist. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
